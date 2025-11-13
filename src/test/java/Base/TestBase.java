@@ -11,7 +11,6 @@ import java.time.Duration;
 
 public class TestBase {
 
-
     @BeforeMethod
     public void setUp() {
         ChromeOptions options = new ChromeOptions();

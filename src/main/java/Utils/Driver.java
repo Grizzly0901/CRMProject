@@ -20,5 +20,4 @@ public class Driver {
         return new WebDriverWait(getWebDriver(), Duration.ofSeconds(10));
     }
 
-
 }

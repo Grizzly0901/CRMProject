@@ -15,5 +15,4 @@ public class LoginPage extends BasePage {
         click(loginLocator);
     }
 
-
 }

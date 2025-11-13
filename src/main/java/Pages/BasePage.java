@@ -58,6 +58,5 @@ public class BasePage {
         return getWait().until(ExpectedConditions.visibilityOfElementLocated(locator));
     }
 
-
 }
 
